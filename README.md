@@ -25,8 +25,7 @@ Welcome to my portfolio! Here, I document a summary of my past and current proje
 <!--- ## Machine Learning --->
 <!--- | Project Link | Models | Tools | Project Summary |  --->
 <!--- |---|---|---|---| --->
-<!--- | [Housing price prediction](https://github.com/danialghamari/ML_basics/tree/main/Supervised_Regression) | RandomForest, Gradient/XGBoost, NN-Regressor | Python, SKlearn, PyTorch | | --->
-## Analytics with SQL
+<!--- | [Housing price prediction](https://github.com/danialghamari/ML_basics/tree/main/Supervised_Regression) | RandomForest, GradientBoosting, XGBoost, LightGBM, NN-Regressor | Python, SKlearn, PyTorch | | --->
 | Project Link | Tools | Project Summary | 
 |---|---|---|
 | [Investigating the effects of the pandemic on nations' economy, education, and health](https://github.com/danialghamari/SQL_projects/tree/main/Covid_19_analysis) | Python, PostgreSQL, Web scraping (Requests, REST API) | |
